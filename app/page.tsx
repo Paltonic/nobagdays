@@ -6,6 +6,8 @@ import Doodles from "./Doodles";
 
 type Page = "home" | "levels" | "classes" | "subjects" | "science" | "religion" | "book";
 
+import InstallButton from "./InstallButton";
+
 export default function Home() {
   const [page, setPage] = useState<Page>("home");
   const [stack, setStack] = useState<Page[]>([]);
@@ -98,6 +100,7 @@ export default function Home() {
 
   return (
     <div className="app">
+      <InstallButton />
       <Doodles />
 
       <div className="container">
